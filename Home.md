@@ -1,2 +1,2 @@
-# Welcome to the viveinpututility-unity wiki!
+# Welcome to the Vive Input Utility Wiki!
 
