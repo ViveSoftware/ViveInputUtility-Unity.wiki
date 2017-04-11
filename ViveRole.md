@@ -39,9 +39,10 @@ using HTC.UnityPlugin.Vive;
 
 public class MyEquipRoleHandler : ViveRole.MapHandler<MyEquipRole>
 {
-    public override void OnInitialize() { RemapAllEquip(); }
-    public override void OnConnectedDeviceChanged(uint deviceIndex, ETrackedDeviceClass deviceClass, string deviceSN, bool connected) { RemapAllEquip(); }
-    public override void OnBindingChanged(HandRole role, string deviceSN, bool bound) { RemapAllEquip(); }
+    public override void OnInitialize() { RemapAll(); }
+    public override void OnConnectedDeviceChanged(uint deviceIndex, ETrackedDeviceClass deviceClass, string deviceSN, bool connected) { RemapAll(); }
+    public override void OnBindingChanged(MyEquipRole role, string deviceSN, bool bound) { RemapAll(); }
+    public override void OnTrackedDeviceRoleChanged() { }
 
     public void RemapAll()
     {
@@ -60,6 +61,12 @@ public class MyEquipRoleManager : MonoBehaviour
     {
         // must assign the handler to enable auto-mapping
         ViveRole.AssignMapHandler(handler);
+    }
+
+    public bool TryGetEquipPosition(MyEquipRole role, out Vector3 pos)
+    {
+        pos = VivePose.GetPoseEx(role).pos;
+        return VivePose.IsValidEx(role);
     }
 }
 ```
