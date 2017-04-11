@@ -1,5 +1,3 @@
-# ViveRole System
-
 ViveRole is a mapping system that relate between logic roles to OpenVR device indices.
 Each role has their own auto-mapping logic, and binding API allow user to customize the relation.
 Noting that:
