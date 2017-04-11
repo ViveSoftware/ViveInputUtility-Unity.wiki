@@ -6,13 +6,13 @@ Noting that:
 * If the bound device is disconnected, the bound role will not mapping to any device index (returns invalid index).
 
 Currently there are 4 built-in roles:
-* DeviceRole
+* **DeviceRole**
     - role that mapping to all 16 devices, ordered exactly same as device index.
-* HandRole
+* **HandRole**
     - role related to standard Vive controllers, with basic RightHand/LeftHand recognition.
-* TrackerRole
-    - role related to Vive trackers, first conntected tracker will be mapping to Tracker1.
-* BodyRole
+* **TrackerRole**
+    - role related** to Vive trackers, first conntected tracker will be mapping to Tracker1.
+* **BodyRole**
     - role related to devices that tracking human limbs.
 
 You can create custom role in an instant by adding **ViveRoleEnumAttribute** to your enum type.
@@ -31,7 +31,7 @@ public enum MyEquipRole
 }
 ```
 
-You can customizing auto-mapping logic by implementing ViveRoleHandler\<EnumType\> and call ViveRole.AssignMapHandler().
+You can customizing auto-mapping logic by implementing **ViveRoleHandler\<EnumType\>** and call **ViveRole.AssignMapHandler()**.
 For Example:
 ``` csharp
 using UnityEngine;
