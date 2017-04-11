@@ -34,6 +34,7 @@ public enum MyEquipRole
 You can customizing auto-mapping logic by implementing ViveRoleHandler\<EnumType\> and call ViveRole.AssignMapHandler().
 For Example:
 ``` csharp
+using UnityEngine;
 using HTC.UnityPlugin.Vive;
 
 public class MyEquipRoleHandler : ViveRole.MapHandler<MyEquipRole>
@@ -48,6 +49,16 @@ public class MyEquipRoleHandler : ViveRole.MapHandler<MyEquipRole>
         // call protected function here to map/unmap relations
         // this.UnmappingAll() to unmap all relations
         // this.MappingRole(MyEquipRole role, uint deviceIndex) to map the role to the device
+    }
+}
+
+public class MyEquipRoleManager : MonoBehaviour
+{
+    public readonly MyEquipRoleHandler handler = new MyEquipRoleHandler();
+
+    public void Awake()
+    {
+        ViveRole.AssignMapHandler(handler);
     }
 }
 ```
