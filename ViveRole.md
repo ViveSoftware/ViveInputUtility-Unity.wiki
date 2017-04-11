@@ -39,10 +39,14 @@ using HTC.UnityPlugin.Vive;
 
 public class MyEquipRoleHandler : ViveRole.MapHandler<MyEquipRole>
 {
+    // called when handler is assigned
     public override void OnInitialize() { RemapAll(); }
+    // called when device connected or disconnected
     public override void OnConnectedDeviceChanged(uint deviceIndex, ETrackedDeviceClass deviceClass, string deviceSN, bool connected) { RemapAll(); }
+    // called when binding changed (Ex. when ViveRole.GetMap<MyEquipRole>().BindRole called)
     public override void OnBindingChanged(MyEquipRole role, string deviceSN, bool bound) { RemapAll(); }
-    public override void OnTrackedDeviceRoleChanged() { }
+    // called when OpenVR TrackedDeviceRoleChanged event emitted
+    public override void OnTrackedDeviceRoleChanged() { RemapAll(); }
 
     public void RemapAll()
     {
