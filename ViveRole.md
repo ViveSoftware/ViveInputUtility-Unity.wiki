@@ -11,7 +11,7 @@ Currently there are 4 built-in roles:
 * **HandRole**
     - role related to standard Vive controllers, with basic RightHand/LeftHand recognition.
 * **TrackerRole**
-    - role related** to Vive trackers, first conntected tracker will be mapping to Tracker1.
+    - role related to Vive trackers, first conntected tracker will be mapping to Tracker1.
 * **BodyRole**
     - role related to devices that tracking human limbs.
 
