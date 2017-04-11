@@ -58,6 +58,7 @@ public class MyEquipRoleManager : MonoBehaviour
 
     public void Awake()
     {
+        // must assign the handler to enable auto-mapping
         ViveRole.AssignMapHandler(handler);
     }
 }
