@@ -31,7 +31,7 @@ public enum MyEquipRole
 }
 ```
 
-You can customizing auto-mapping logic by implementing **ViveRoleHandler\<EnumType\>** and call **ViveRole.AssignMapHandler()**.
+You can customize auto-mapping logic by implementing **ViveRoleHandler\<EnumType\>** and call **ViveRole.AssignMapHandler()** to enable it.
 For Example:
 ``` csharp
 using UnityEngine;
