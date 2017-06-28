@@ -1,4 +1,4 @@
-    This example shows how to build up the basic environment that can interact with Unity built-in UI component.
+This example shows how to build up the basic environment that can interact with Unity built-in UI component.
 
 * Remove default Main Camera and add the [CameraRig] prefab to setup a basic VR supported scene.
 
