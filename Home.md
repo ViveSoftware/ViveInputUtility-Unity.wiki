@@ -29,12 +29,12 @@ Now the plugin is extended with following features:
     - Grab objects with controller
   * Example 6.ControllerManagerSample
   * Example 7.RoleBindingExmaple
+
+## Articles
+  * [Role Bindings](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/ViveRole)
   * Embedded Binding Interface
   * Setup External Camera
 
 ## References
   * API Documentation
   * Component Documentation
-
-## Articles
-  * [Role Bindings](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/ViveRole)
