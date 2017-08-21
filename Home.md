@@ -29,8 +29,8 @@ Now the plugin is extended with following features:
     - Grab objects with controller
   * Example 6.ControllerManagerSample
   * Example 7.RoleBindingExmaple
-  * Setup External Camera
   * Embedded Binding Interface
+  * Setup External Camera
 
 ## References
   * API Documentation
