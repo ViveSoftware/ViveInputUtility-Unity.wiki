@@ -32,8 +32,8 @@ Now the plugin is extended with following features:
 
 ## Articles
   * [Role Bindings](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/ViveRole)
-  * Embedded Binding Interface
-  * Setup External Camera
+  * [Embedded Binding Interface](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface)
+  * [Setup External Camera](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Setup-External-Camera)
 
 ## References
   * API Documentation
