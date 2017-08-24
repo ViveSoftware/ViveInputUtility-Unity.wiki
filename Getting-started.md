@@ -1,4 +1,14 @@
-# Installation
+# Setup Unity Editor
+
+Vive Input Utility for Unity works in Unity Editor (v5.3.6 or newer),
+which is available on [Unity Download Page](https://unity3d.com/get-unity/download).
+It is recommended to install the latest version to get better VR rendering performance.
+
+# Setup Unity project for VR enviroment
+
+
+
+# Install plugins
 
 * Open a project in Unity Editor (5.3.6 or newer)
 * Import Vive Input Utility plugin from [Unity Asset Store](http://u3d.as/uF7) or download the latest release from [GitHub](https://github.com/ViveSoftware/ViveInputUtility-Unity/releases/latest)
