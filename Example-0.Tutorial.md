@@ -36,6 +36,6 @@ This example shows how to build up the basic environment that can interact with 
 
 ***
 * UGUI now catches events from your Vive controllers!
-* You can find this tutorial scene in Asset/HTC.UnityPlugin/ViveInputUtility/Examples/0.Tutorial
+* You can find the complete scene in Asset/HTC.UnityPlugin/ViveInputUtility/Examples/0.Tutorial
 
 ![tutorial_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/tutorial_08.png)
