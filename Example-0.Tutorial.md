@@ -1,6 +1,6 @@
 This example shows how to build up the basic environment that can interact with Unity built-in UI component.
 
-* Remove default Main Camera and add the [CameraRig] prefab to setup a basic VR supported scene.
+* After opening a new scene, remove default Main Camera and add the [CameraRig] prefab to setup a basic VR supported scene.
 
 ![tutorial_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/tutorial_01.png)
 
