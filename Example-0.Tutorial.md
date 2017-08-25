@@ -1,6 +1,6 @@
 This example shows how to build up the basic environment that can interact with Unity built-in UI component.
 
-* After opening a new scene, remove default Main Camera and drag the ViveCameraRig prefab to setup a basic VR scene. This prefab simply include VR devices like HMD(Camera), controllers and trackers.
+* After opening a new scene, remove default Main Camera and add the ViveCameraRig prefab to setup a basic VR scene. This prefab simply include VR devices like HMD(Camera), controllers and trackers.
 
 ![tutorial_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/tutorial_01.png)
 
