@@ -5,7 +5,7 @@ This example shows how to build up the basic environment that can interact with 
 ![tutorial_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/tutorial_01.png)
 
 ***
-* Add VivePointers prefab into the scene.
+* Add VivePointers prefab into the scene. This prefab contains 2 event raycasters that can interact with the UI elements.
 
 ![tutorial_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/tutorial_02.png)
 
