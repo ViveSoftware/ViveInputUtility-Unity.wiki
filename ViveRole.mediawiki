@@ -1,19 +1,65 @@
-ViveRole is a mapping system that relate between logic roles to OpenVR device indices.
-Each role has their own auto-mapping logic, and binding API allow user to customize the relation.
-Noting that:
+ViveRole is a mapping system that relate between logic roles and tracking devices.
+That means application can indicate tracking device by logic role instead of device index.
+
+= Logic Roles =
+There are 4 built-in role sets, each role set has their own default mapping logic:
+# DeviceRole
+#:;Device0 ~ Device15
+#::role that mapping to all 16 devices, ordered exactly same as device index.
+# HandRole
+#:;RightHand
+#::Mapping to the controller on the right hand side.
+#:;LeftHand
+#::Mapping to the controller on the left hand side.
+#:;ExternalCamera
+#::Mapping to the 3rd found controller. If 3rd controller not available, then mapping to the first found generic tracker. It is also the default tracking target of ExternalCameraHook.
+#:;Controller4 ~ 15
+#::Mapping to the rest of <b><i>n</i></b>th found controllers.
+# TrackerRole
+#:;Tracker0 ~ Tracker15
+#::Mapping to the <b><i>n</i></b>th found generic trackers.
+# BodyRole
+#:;Head
+#:;RightHand
+#:;LeftHand
+#:;RightFoot
+#:;LeftFoot
+#:;Hip
+
+= Indicating Tracking Device =
+Most of the API in Vive Input Utility use roles to indicate tracking device.
+
+For example:
+``` csharp
+using HTC.UnityPlugin.Vive;
+using UnityEngine;
+
+public class ExampleClass : MonoBehaviour
+{
+    private void Update()
+    {
+        // common functions that use role to indicate device
+        uint exCamDeviceIndex = ViveRole.GetDeviceIndexEx(HandRole.ExternalCamera);
+        bool rightPadTouched = ViveInput.GetPressEx(HandRole.RightHand, ControllerButton.PadTouch);
+        float leftTriggerValue = ViveInput.GetAxisEx(HandRole.LeftHand, ControllerAxis.Trigger);
+        Quaternion headRotation = VivePose.GetPoseEx(BodyRole.Head).rot;
+        Vector3 tracker1Position = VivePose.GetPoseEx(TrackerRole.Tracker1).pos;
+    }
+}
+```
+
+= Role Bindings =
+
+There are some restriction for bindings in each role set.
+
+Before v1.6.4:
 * Both mapping (role \<=\> device index) binding (role \<=\> device serial number) are one-on-one relation
 * When a device serial number is binding to a role, it means that role is always mapping to the specific device
 * If the bound device is disconnected, the bound role will not mapping to any device index (returns invalid index).
+> For example: 
 
-Currently there are 4 built-in roles:
-* **DeviceRole**
-    - role that mapping to all 16 devices, ordered exactly same as device index.
-* **HandRole**
-    - role related to standard Vive controllers, with basic RightHand/LeftHand recognition.
-* **TrackerRole**
-    - role related to Vive trackers, first conntected tracker will be mapping to Tracker1.
-* **BodyRole**
-    - role related to devices that tracking human limbs.
+After v1.7.0:
+
 
 You can create custom role in an instant by adding **ViveRoleEnumAttribute** to your enum type.
 For example:
