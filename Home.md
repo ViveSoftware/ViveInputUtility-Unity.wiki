@@ -31,7 +31,7 @@ Now the plugin is extended with following features:
   * Example 7.RoleBindingExmaple
 
 ## Articles
-  * [Role Bindings](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/ViveRole)
+  * [[ViveRole]]
   * [Embedded Binding Interface](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface)
   * [Setup External Camera](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Setup-External-Camera)
 
