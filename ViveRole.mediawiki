@@ -83,7 +83,7 @@ public class ExampleClass : MonoBehaviour
     }
 }
 ```
-Note that the <b>ViveRoleProperty</b> field can also be changed in the inspector:
+Note that the <b>ViveRoleProperty</b> value can also be changed in the inspector:
 
 [[https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/example_component_using_vive_role_property.png]]
 
