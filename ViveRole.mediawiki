@@ -51,7 +51,7 @@ public class ExampleClass : MonoBehaviour
 You can also use <b>ViveRoleProperty</b> to represent a role.
 This class basically holds a enum type and a enum value.
 
-This example shows how it works:
+This example shows how it works with the role enum:
 ``` csharp
 using HTC.UnityPlugin.Vive;
 using UnityEngine;
