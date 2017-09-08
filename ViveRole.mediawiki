@@ -2,7 +2,7 @@ ViveRole is a mapping system that relate between logic roles and tracking device
 That means application can indicate tracking device by logic role instead of device index.
 
 = Logic Roles =
-There are 4 built-in role sets, each role set has their own default mapping logic:
+Now there are 4 built-in role sets, each role set has their own default mapping logic:
 # DeviceRole
 #:;Device0 ~ Device15
 #::role that mapping to all 16 devices, ordered exactly same as device index.
@@ -27,7 +27,8 @@ There are 4 built-in role sets, each role set has their own default mapping logi
 #:;Hip
 
 = Indicating Tracking Device =
-Most of the API in Vive Input Utility use roles to indicate tracking device.
+ViveRole defines the logic roles using enum type.
+Most of the API in Vive Input Utility use the role enum types to indicate tracking device.
 
 For example:
 ``` csharp
@@ -42,11 +43,49 @@ public class ExampleClass : MonoBehaviour
         uint exCamDeviceIndex = ViveRole.GetDeviceIndexEx(HandRole.ExternalCamera);
         bool rightPadTouched = ViveInput.GetPressEx(HandRole.RightHand, ControllerButton.PadTouch);
         float leftTriggerValue = ViveInput.GetAxisEx(HandRole.LeftHand, ControllerAxis.Trigger);
-        Quaternion headRotation = VivePose.GetPoseEx(BodyRole.Head).rot;
         Vector3 tracker1Position = VivePose.GetPoseEx(TrackerRole.Tracker1).pos;
+        Quaternion headRotation = VivePose.GetPoseEx(BodyRole.Head).rot;
     }
 }
 ```
+You can also use <b>ViveRoleProperty</b> to represent a role.
+This class basically holds a enum type and a enum value.
+
+This example shows how it works:
+``` csharp
+using HTC.UnityPlugin.Vive;
+using UnityEngine;
+
+public class ExampleClass : MonoBehaviour
+{
+    // set default value as HandRole.RightHand
+    public ViveRoleProperty viveRole = ViveRoleProperty.New(HandRole.RightHand);
+
+    private void Update()
+    {
+        uint deviceIndex = viveRole.GetDeviceIndex();
+        float triggerValue = ViveInput.GetAxis(viveRole, ControllerAxis.Trigger);
+        transform.localPosition = VivePose.GetPose(viveRole).pos;
+        transform.localRotation = VivePose.GetPose(viveRole).rot;
+
+        // switch hands when menu button pressed
+        if (ViveInput.GetPressDown(viveRole, ControllerButton.Menu))
+        {
+            if (viveRole.IsRole(HandRole.RightHand))
+            {
+                viveRole.SetEx(HandRole.LeftHand);
+            }
+            else
+            {
+                viveRole.SetEx(HandRole.RightHand);
+            }
+        }
+    }
+}
+```
+Note that the <b>ViveRoleProperty</b> field can also be changed in the inspector:
+
+[[https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/example_component_using_vive_role_property.png]]
 
 = Role Bindings =
 
