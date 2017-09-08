@@ -28,7 +28,7 @@ Now there are 4 built-in role sets, each role set has their own default mapping 
 
 = Using Role Enum and ViveRoleProperty =
 ViveRole defines the logic roles using enum type.
-Most of the API in Vive Input Utility use the role enum types to indicate tracking device.
+Most of the API in Vive Input Utility use the role enum to indicate tracking device.
 
 For example:
 ``` csharp
@@ -86,6 +86,8 @@ public class ExampleClass : MonoBehaviour
 Note that the <b>ViveRoleProperty</b> value can also be changed in the inspector:
 
 [[https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/example_component_using_vive_role_property.png]]
+
+= Create Customized Role =
 
 = Role Bindings =
 
