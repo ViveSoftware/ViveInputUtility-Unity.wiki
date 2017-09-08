@@ -26,7 +26,7 @@ Now there are 4 built-in role sets, each role set has their own default mapping 
 #:;LeftFoot
 #:;Hip
 
-= Indicating Tracking Device =
+= Using Role Enum and ViveRoleProperty =
 ViveRole defines the logic roles using enum type.
 Most of the API in Vive Input Utility use the role enum types to indicate tracking device.
 
