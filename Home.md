@@ -19,7 +19,7 @@ Now the plugin is extended with following features:
     - Instructions for downloading and installing the Vive Input Utility and dependent packages.
 
 ## Learning Vive Input Utility
-  * [Guide document](ViveInputUtility-Unity/blob/gh-pages/assets/doc/guide.pdf)
+  * [Guide document](../blob/gh-pages/assets/doc/guide.pdf)
   * [Example 0.Tutorial](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Example-0.Tutorial)
   * Example 1.UGUI
   * Example 2.2DDragDrop
