@@ -31,7 +31,7 @@ Now the plugin is extended with following features:
   * Example 7.RoleBindingExmaple
 
 ## Articles
-  * [[ViveRole]]
+  * [ViveRole](ViveRole)
   * [Embedded Binding Interface](Embedded-Binding-Interface)
   * [Setup External Camera](Setup-External-Camera)
 
