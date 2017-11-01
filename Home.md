@@ -20,7 +20,7 @@ Now the plugin is extended with following features:
 
 ## Learning Vive Input Utility
   * [Guide document](../blob/gh-pages/assets/doc/guide.pdf)
-  * [Example 0.Tutorial](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Example-0.Tutorial)
+  * [Example 0.Tutorial](Example-0.Tutorial)
   * Example 1.UGUI
   * Example 2.2DDragDrop
   * Example 3.3DDrag
@@ -32,8 +32,8 @@ Now the plugin is extended with following features:
 
 ## Articles
   * [[ViveRole]]
-  * [Embedded Binding Interface](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface)
-  * [Setup External Camera](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Setup-External-Camera)
+  * [Embedded Binding Interface](Embedded-Binding-Interface)
+  * [Setup External Camera](Setup-External-Camera)
 
 ## References
   * API Documentation
