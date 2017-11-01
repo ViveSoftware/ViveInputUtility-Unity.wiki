@@ -15,7 +15,7 @@ Now the plugin is extended with following features:
   * Support OpenVR & OculusVR
 
 ## Installing Vive Input Utility
-  * [Getting started](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Getting-started)
+  * [Getting started](Getting-started)
     - Instructions for downloading and installing the Vive Input Utility and dependent packages.
 
 ## Learning Vive Input Utility
