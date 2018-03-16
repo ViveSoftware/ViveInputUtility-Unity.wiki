@@ -12,7 +12,11 @@ Now the plugin is extended with following features:
   * Object grabbers
   * Teleport
   * Virtual Role to identify VR devices
-  * Support OpenVR & OculusVR
+  * Support Devices
+    - VIVE (OpenVR compatible device)
+    - Oculus Rift & Touch
+    - Daydream
+    - VIVE Focus (VIVE Wave compatible device)
 
 ## Installing Vive Input Utility
   * [Getting started](Getting-started)
