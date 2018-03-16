@@ -12,7 +12,7 @@ Now the plugin is extended with following features:
   * Object grabbers
   * Teleport
   * Virtual Role to identify VR devices
-  * Support Devices
+  * Support devices
     - VIVE (OpenVR compatible device)
     - Oculus Rift & Touch
     - Daydream
