@@ -25,13 +25,13 @@ Now the plugin is extended with following features:
 ## Learning Vive Input Utility
   * [Guide document](../blob/gh-pages/assets/doc/guide.pdf)
   * [Example 0.Tutorial](Example-0.Tutorial)
-  * Example 1.UGUI
-  * Example 2.2DDragDrop
+  * [Example 1.UGUI](Example-1.UGUI)
+  * [Example 2.2DDragDrop](Example-2.2DDragDrop)
   * Example 3.3DDrag
-  * Example 4.Teleport
-  * Exmaple 5.ColliderEvent
+  * [Example 4.Teleport](Example-4.Teleport)
+  * [Exmaple 5.ColliderEvent](Example-5.ColliderEvent)
     - Grab objects with controller
-  * Example 6.ControllerManagerSample
+  * [Example 6.ControllerManagerSample](Example-6.ControllerManagerSample)
   * Example 7.RoleBindingExmaple
 
 ## Articles
