@@ -2,6 +2,7 @@
 * Requires checking the Simulator support toggle in **Edit > Preferences... > VIUSettings**.
 * Simulator can only be enabled when no VR device detected.
 
+***
 * There are 2 ways to manipulate the fake devices
 1. Handle events by script manually
    1. HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
@@ -47,6 +48,8 @@
       1. [K] Pitch-
       1. [L] Yaw+
       1. [J] Yaw-
+
+***
 * Note: When the simulator is enabled, it is always started with 3 fake devices
 1. [0] HMD (selected)
 1. [1] Right Controller
