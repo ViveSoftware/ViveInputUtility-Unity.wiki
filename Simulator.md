@@ -1,0 +1,7 @@
+Simulator is a fake VRModule that spawn/remove fake devices, create fake tracking and fake input events.
+Requires checking the Simulator support toggle in **Edit > Preferences... > VIUSettings**.
+Simulator can only be enabled when no VR device detected.
+
+* There are 2 ways to manipulate the fake devices
+1. Handle events by script manually
+1. Use Keyboard-Mouse control (can be disabled in VIUSettings)
