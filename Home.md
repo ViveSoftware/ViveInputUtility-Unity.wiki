@@ -39,6 +39,7 @@ Now the plugin is extended with following features:
   * [Embedded Binding Interface](Embedded-Binding-Interface)
   * [Setup External Camera](Setup-External-Camera)
   * [VIU Settings](VIU-Settings)
+  * [Simulator](Simulator)
 
 ## References
   * API Documentation
