@@ -4,5 +4,5 @@
 
 1. There are 2 ways to manipulate the fake devices
 1. Handle events by script manually
-  1. HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
+   1. HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
 1. Use Keyboard-Mouse control (can be disabled in VIUSettings)
