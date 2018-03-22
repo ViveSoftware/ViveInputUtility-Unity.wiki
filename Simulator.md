@@ -8,7 +8,7 @@
       1. Invoked each frame when VRModule performs a device state update
       1. Write device state into currState argument to manipulate devices
       1. Read-only argument prefState preserved device state in last frame
-1. Use Keyboard-Mouse control (can be disabled in VIUSettings)
+1. Use Keyboard-Mouse control (can be disabled in VIU Settings)
    1. Add/Remove/Select devices
       1. [0~9] Add and select device N if device N is not selected, otherwise, deselect it
       1. [` + 0~5] Add and select device 10+N if device 10+N is not selected, otherwise, deselect it
@@ -34,19 +34,19 @@
       1. [MouseMiddle] Press Grip on selected device
       1. [Hold Shift + MouseMove] Touch Trackpad on selected device
    1. Control HMD
-      1. [T] Move hmd forward
-      1. [G] Move hmd backward
-      1. [H] Move hmd right
-      1. [F] Move hmd left
-      1. [Y] Move hmd up
-      1. [R] Move hmd down
-      1. [N] Roll+ hmd
-      1. [V] Roll- hmd
-      1. [B] Reset hmd roll
-      1. [I] Pitch+ hmd
-      1. [K] Pitch- hmd
-      1. [L] Yaw+ hmd
-      1. [J] Yaw- hmd
+      1. [T] Move forward
+      1. [G] Move backward
+      1. [H] Move right
+      1. [F] Move left
+      1. [Y] Move up
+      1. [R] Move down
+      1. [N] Roll+
+      1. [V] Roll-
+      1. [B] Reset roll
+      1. [I] Pitch+
+      1. [K] Pitch-
+      1. [L] Yaw+
+      1. [J] Yaw-
 * Note: When the simulator is enabled, it is always started with 3 fake devices
 1. [0] HMD (selected)
 1. [1] Right Controller
