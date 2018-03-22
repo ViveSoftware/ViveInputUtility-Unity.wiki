@@ -9,6 +9,7 @@
       1. Invoked each frame when VRModule performs a device state update
       1. Write device state into currState argument to manipulate devices
       1. Read-only argument prefState preserved device state in last frame
+
 1. Use Keyboard-Mouse control (can be disabled in VIU Settings)
    1. Add/Remove/Select devices
       1. [0~9] Add and select device N if device N is not selected, otherwise, deselect it
