@@ -38,6 +38,7 @@ Now the plugin is extended with following features:
   * [ViveRole](ViveRole)
   * [Embedded Binding Interface](Embedded-Binding-Interface)
   * [Setup External Camera](Setup-External-Camera)
+  * [VIU Settings](VIU-Settings)
 
 ## References
   * API Documentation
