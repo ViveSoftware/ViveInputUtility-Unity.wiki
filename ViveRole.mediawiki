@@ -91,7 +91,7 @@ Note that <b>ViveRoleProperty</b>'s value can also be changed in inspector:
 
 = Role Bindings =
 
-You can create custom role in an instant by adding **ViveRoleEnumAttribute** to your enum type.
+You can create custom role in an instant by adding '''ViveRoleEnumAttribute''' to your enum type.
 For example:
 ``` csharp
 using HTC.UnityPlugin.Vive;
@@ -107,7 +107,7 @@ public enum MyEquipRole
 }
 ```
 
-You can customize auto-mapping logic by implementing **ViveRoleHandler\<EnumType\>** and call **ViveRole.AssignMapHandler()** to enable it.
+You can customize auto-mapping logic by implementing '''<nowiki>ViveRoleHandler<EnumType></nowiki>''' and call '''ViveRole.AssignMapHandler()''' to enable it.
 For Example:
 ``` csharp
 using UnityEngine;
