@@ -91,15 +91,6 @@ Note that <b>ViveRoleProperty</b>'s value can also be changed in inspector:
 
 = Role Bindings =
 
-There are some restriction for bindings in each role set.
-
-Before v1.6.4:
-* Both mapping (role \<=\> device index) binding (role \<=\> device serial number) are one-on-one relation
-* When a device serial number is binding to a role, it means that role is always mapping to the specific device
-* If the bound device is disconnected, the bound role will not mapping to any device index (returns invalid index).
-
-
-
 You can create custom role in an instant by adding **ViveRoleEnumAttribute** to your enum type.
 For example:
 ``` csharp
