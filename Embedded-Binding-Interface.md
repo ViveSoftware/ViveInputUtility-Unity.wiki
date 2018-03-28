@@ -13,20 +13,20 @@ To enable role binding in VIU Settings.
 
 ***
 Role Binding can be activated in any of the example scenes.
-1. Choose any of the 3 roles to bind.
-1. Click on the + button to bind device.
+* Choose any of the 3 roles to bind.
+* Click on the + button to bind device.
 
 ![binding_interface_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_03.png)
 
-1. Developers can click at the connected devices shown in red box.
+* Developers can click at the connected devices shown in red box.
 
 ![binding_interface_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_04.png)
 
-1. Use mouse to hover over any of the devices that will show device serial number in red box.
+* Use mouse to hover over any of the devices that will show device serial number in red box.
 
 ![binding_interface_05](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_05.png)
 
-1. Developers can define a role for the selected device.
+* Developers can define a role for the selected device.
 
 ![binding_interface_06](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_06.png)
 
@@ -34,6 +34,6 @@ Role Binding can be activated in any of the example scenes.
 
 ![binding_interface_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_08.png)
 
-1. Click Save button to save changes.
+* Click Save button to save changes.
 
 ![binding_interface_09](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_09.png)
