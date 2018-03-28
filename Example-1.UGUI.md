@@ -1,4 +1,4 @@
-This example extends from 0.Tutorial example to introduce more UI components and users also can re-use UGUI components from their previous projects to work with Vive Input Utility seamlessly.
+This example extends from 0.Tutorial example to introduce more UI components and developers also can re-use UGUI components from their previous projects to work with Vive Input Utility seamlessly.
 
 * Click "Add Component" to add the Image script.
 
