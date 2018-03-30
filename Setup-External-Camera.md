@@ -5,6 +5,6 @@
 
 ***
 * After external camera is enabled, developers will see Game view being divided into four small views.
-The upper half view requires a tracker to see objects.
+* The upper half view requires a tracker to see objects.
 
 ![external_camera_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/external_camera_02.png)
