@@ -32,8 +32,8 @@
       1. [ArrowLeft] Yaw- selected device
       1. [MouseMove] Pitch/Yaw selected device
       1. [MouseLeft] Press Trigger on selected device
-      1. [MouseRight] Press Trackpad on selected device
-      1. [MouseMiddle] Press Grip on selected device
+      1. [MouseRight] Press Grip on selected device
+      1. [MouseMiddle] Press Trackpad on selected device
       1. [Hold Shift + MouseMove] Touch Trackpad on selected device
    1. Control HMD
       1. [T] Move forward
