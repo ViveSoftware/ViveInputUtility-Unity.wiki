@@ -5,7 +5,19 @@
 1. Java JDK (jdk1.8.0_171)
 
 ***
-### 
+### Steps to build APK
+1. Download and import Vive Input Utility(v.1.8.2) from Asset Store
+Note: VIVE Focus requires Unity Editor 5.6.3 and above
+1. Import WaveVR SDK(version 2.0.32) Unity plugin
+   * Go to Assets > Import Package > Custom Package… and select wavevr.unitypackage
+   * 3 extra folders(ControllerModel/Plugins/WaveVR) will appear in project folder
+   * Fix compile error due to WVR API updated in latest release
+     In WaveVRModule.cs line 133, add (uint) as below,
+     _**if (Interop.WVR_GetInputDeviceState(deviceType, INPUT_TYPE, ref buttons, ref touches, m_analogStates, 
+     **(uint)**m_analogStates.Length))**_
+
+
+
 
 * Reference
   - Download [WaveVR SDK](https://vivedeveloper.com/knowledgebase/wave-sdk/)
