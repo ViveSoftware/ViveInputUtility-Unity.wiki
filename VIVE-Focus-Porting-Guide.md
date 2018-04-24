@@ -22,6 +22,8 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
      ```
      if (Interop.WVR_GetInputDeviceState(deviceType, INPUT_TYPE, ref buttons, ref touches, m_analogStates, 
      (uint)m_analogStates.Length))
+     {
+         ...
      ```
 1. Go to **Edit > Preferences… > VIU Settings**, click Switch Platform button of VIVE Focus
 
