@@ -33,6 +33,10 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
    ![portingguide_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_04.png)
 
+1. Check VIVE Focus in VIU Settings
+
+   ![portingguide_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_08.png)
+
 ***
 ### Troubleshooting
 1. Unity Editor did not install Android Support
