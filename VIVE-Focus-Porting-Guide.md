@@ -37,6 +37,10 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
    ![portingguide_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_08.png)
 
+1. Add ViveCameraRig and VivePointers prefabs to your scene
+
+   ![portingguide_09](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_09.png)
+
 ***
 ### Troubleshooting
 1. Unity Editor did not install Android Support
