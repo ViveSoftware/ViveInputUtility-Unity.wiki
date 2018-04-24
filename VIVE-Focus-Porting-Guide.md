@@ -12,9 +12,11 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
    * Go to Assets > Import Package > Custom Package… and select wavevr.unitypackage
    * 3 extra folders(ControllerModel/Plugins/WaveVR) will appear in project folder
    * Fix compile error due to WVR API updated in latest release
+     ```
      In WaveVRModule.cs line 133, add (uint) as below,
      _if (Interop.WVR_GetInputDeviceState(deviceType, INPUT_TYPE, ref buttons, ref touches, m_analogStates, 
      `(uint)`m_analogStates.Length))_
+     ```
 
 
 
