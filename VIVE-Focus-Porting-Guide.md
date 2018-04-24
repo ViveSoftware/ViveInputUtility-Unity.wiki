@@ -17,7 +17,7 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
    ![portingguide_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_02.png)
 
-   * Fix compile error due to WVR API updated in latest release
+   * Fix compile error due to WVR API updated in latest release. 
      In WaveVRModule.cs line 133, add `(uint)` as below,
      ```
      if (Interop.WVR_GetInputDeviceState(deviceType, INPUT_TYPE, ref buttons, ref touches, m_analogStates, 
