@@ -9,13 +9,13 @@
 1. Download and import Vive Input Utility(v.1.8.2) from Asset Store
 Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
-[portingguide_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_01.png)
+..![portingguide_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_01.png)
 
 1. Import WaveVR SDK(version 2.0.32) Unity plugin
    * Go to Assets > Import Package > Custom Package… and select wavevr.unitypackage
    * 3 extra folders(ControllerModel/Plugins/WaveVR) will appear in project folder
 
-[portingguide_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_02.png)
+..![portingguide_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_02.png)
 
    * Fix compile error due to WVR API updated in latest release
      In WaveVRModule.cs line 133, add `(uint)` as below,
@@ -25,11 +25,11 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
      ```
 1. Go to **Edit > Preferences… > VIU Settings**, click Switch Platform button of VIVE Focus
 
-[portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_03.png)
+..![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_03.png)
 
 1. Import recommended WaveVR Settings
 
-[portingguide_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_04.png)
+..![portingguide_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_04.png)
 
 ***
 ### Troubleshooting
