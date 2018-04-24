@@ -27,10 +27,21 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
 ![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_03.png)
 
+1. Import recommended WaveVR Settings
+
+![portingguide_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_04.png)
+
 ***
 ### Troubleshooting
 1. Unity Editor did not install Android Support
+
+![portingguide_05](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_05.png)
+![portingguide_06](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_06.png)
+
 1. Setup External Tools in Unity Preferences
 
-* Reference
-  - Download [WaveVR SDK](https://vivedeveloper.com/knowledgebase/wave-sdk/)
+![portingguide_07](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_07.png)
+
+***
+### Reference
+* Download [WaveVR SDK](https://vivedeveloper.com/knowledgebase/wave-sdk/)
