@@ -8,4 +8,4 @@
 ### 
 
 * Reference
-  - [WaveVR SDK](https://vivedeveloper.com/knowledgebase/wave-sdk/)
+  - Download [WaveVR SDK](https://vivedeveloper.com/knowledgebase/wave-sdk/)
