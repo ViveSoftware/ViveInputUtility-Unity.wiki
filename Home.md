@@ -40,6 +40,8 @@ Now the plugin is extended with following features:
   * [Setup External Camera](Setup-External-Camera)
   * [VIU Settings](VIU-Settings)
   * [Simulator](Simulator)
+  * [VIVE Focus Porting Guide](VIVE-Focus-Porting-Guide)
+
 
 ## References
   * API Documentation
