@@ -3,7 +3,7 @@
 1. Android SDK (version 3859397)
    * sdkmanager --sdk_root=<android_sdk_home> --package_file=<[pkg_file](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/doc/pkg_files.txt)>
 1. Java JDK (jdk1.8.0_171)
-   * Note: Java JDK 10 is not supported
+   * Note: Java JDK **10** is not compatible
 
 ***
 ### Steps to build APK
