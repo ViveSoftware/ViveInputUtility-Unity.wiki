@@ -1,5 +1,6 @@
 ### Development Environment Setup
 1. Unity 5.6.3f1 with Android Support
+   * Note: Unity version before 5.6.3f1 is not compatible
 1. Android SDK (version 3859397)
    * sdkmanager --sdk_root=<android_sdk_home> --package_file=<[pkg_file](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/doc/pkg_files.txt)>
 1. Java JDK (jdk1.8.0_171)
