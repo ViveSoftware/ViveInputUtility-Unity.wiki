@@ -5,13 +5,13 @@
 
 ***
 * There are 2 ways to manipulate the simulated devices
-* Handle events by script manually
+1. Handle events by script manually
    * HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
       * Invoked each frame when VRModule performs a device state update
       * Write device state into currState argument to manipulate devices
       * Read-only argument prefState preserved device state in last frame
 
-* Use Keyboard-Mouse control (can be disabled in VIU Settings)
+1. Use Keyboard-Mouse control (can be disabled in VIU Settings)
    * Add/Remove/Select devices
       * [0~9] Add and select device N if device N is not selected
       * [` + 0~5] Add and select device 10+N if device 10+N is not selected
