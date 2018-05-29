@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/simulator_01.png)
 * Simulator is a mock VRModule that spawns and removes simulated devices which simulate tracking and input events.
 * Simulator allows developers to test scenes using mouse and keyboard without the need for VR devices.
 * Requires checking the Simulator support toggle in **Edit > Preferences... > [VIU Settings](VIU-Settings)**.
@@ -64,6 +65,8 @@
   * [White] Connected
   * [Green] Selected
   * [Grey] Not connected
+
+![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/simulator_02.png)
 * When Simulator is enabled, it is always started with 3 simulated devices
   * [0] HMD 
   * [1] Right Controller
