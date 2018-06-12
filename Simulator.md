@@ -1,57 +1,73 @@
-* Simulator is a fake VRModule that spawn/remove fake devices, create fake tracking and fake input events.
+![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/simulator_01.png)
+* Simulator is a mock VRModule that spawns and removes simulated devices which simulate tracking and input events.
+* Simulator allows developers to test scenes using mouse and keyboard without the need for VR devices.
 * Requires checking the Simulator support toggle in **Edit > Preferences... > [VIU Settings](VIU-Settings)**.
-* Simulator can only be enabled when no VR device detected.
+* Simulator can only be enabled when no VR device is detected.
 
 ***
-* There are 2 ways to manipulate the fake devices
+* There are 2 ways to manipulate the simulated devices
 1. Handle events by script manually
-   1. HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
-      1. Invoked each frame when VRModule performs a device state update
-      1. Write device state into currState argument to manipulate devices
-      1. Read-only argument prefState preserved device state in last frame
+   * HTC.UnityPlugin.VRModuleManagement.VRModule.Simulator.onUpdateDeviceState
+      * Invoked each frame when VRModule performs a device state update
+      * Write device state into currState argument to manipulate devices
+      * Read-only argument prefState preserved device state in last frame
 
 1. Use Keyboard-Mouse control (can be disabled in VIU Settings)
-   1. Add/Remove/Select devices
-      1. [0~9] Add and select device N if device N is not selected, otherwise, deselect it
-      1. [` + 0~5] Add and select device 10+N if device 10+N is not selected, otherwise, deselect it
-      1. [Shift + 0~9] Remove and deselect device N
-      1. [Shift + ` + 0~5] Remove and deselect device 10+N
-   1. Control selected device
-      1. [W] Move selected device forward
-      1. [S] Move selected device backward
-      1. [D] Move selected device right
-      1. [A] Move selected device left
-      1. [E] Move selected device up
-      1. [Q] Move selected device down
-      1. [C] Roll+ selected device
-      1. [Z] Roll- selected device
-      1. [X ] Reset selected device roll
-      1. [ArrowUp] Pitch+ selected device
-      1. [ArrowDown] Pitch- selected device
-      1. [ArrowRight] Yaw+ selected device
-      1. [ArrowLeft] Yaw- selected device
-      1. [MouseMove] Pitch/Yaw selected device
-      1. [MouseLeft] Press Trigger on selected device
-      1. [MouseRight] Press Grip on selected device
-      1. [MouseMiddle] Press Trackpad on selected device
-      1. [Hold Shift + MouseMove] Touch Trackpad on selected device
-   1. Control HMD
-      1. [T] Move forward
-      1. [G] Move backward
-      1. [H] Move right
-      1. [F] Move left
-      1. [Y] Move up
-      1. [R] Move down
-      1. [N] Roll+
-      1. [V] Roll-
-      1. [B] Reset roll
-      1. [I] Pitch+
-      1. [K] Pitch-
-      1. [L] Yaw+
-      1. [J] Yaw-
+   * Add/Remove/Select devices
+      * [0~9] Add and select device N if device N is not selected
+      * [` + 0~5] Add and select device 10+N if device 10+N is not selected
+      * [Shift + 0~9] Remove and deselect device N
+      * [Shift + ` + 0~5] Remove and deselect device 10+N
+      * [ESC] When a device is selected, deselect it
+   * Control selected device
+      * [W] Move selected device forward
+      * [S] Move selected device backward
+      * [D] Move selected device right
+      * [A] Move selected device left
+      * [E] Move selected device up
+      * [Q] Move selected device down
+      * [C] Roll+ selected device
+      * [Z] Roll- selected device
+      * [X ] Reset selected device roll
+      * [ArrowUp] Pitch+ selected device
+      * [ArrowDown] Pitch- selected device
+      * [ArrowRight] Yaw+ selected device
+      * [ArrowLeft] Yaw- selected device
+      * [MouseMove] Pitch/Yaw selected device
+      * [MouseLeft] Press Trigger on selected device
+      * [MouseRight] Press Trackpad on selected device
+      * [MouseMiddle] Press Grip on selected device
+      * [M] Press Menu button on selected device
+      * [Hold Shift + MouseMove] Touch Trackpad on selected device
+   * Control HMD
+      * [T] Move forward
+      * [G] Move backward
+      * [H] Move right
+      * [F] Move left
+      * [Y] Move up
+      * [R] Move down
+      * [N] Roll+
+      * [V] Roll-
+      * [B] Reset roll
+      * [I] Pitch+
+      * [K] Pitch-
+      * [L] Yaw+
+      * [J] Yaw-
+   * Others
+      * [ESC] When no device is selected, pause Simulator
+      * [F1] Toggle instructions
+      * [F2] Align devices with HMD
+      * [F3] Reset all devices to initial state
 
 ***
-* Note: When the simulator is enabled, it is always started with 3 fake devices
-1. [0] HMD (selected)
-1. [1] Right Controller
-1. [2] Left Controller
+* When no simulated device is selected, use **WASD / QE** keys and **Mouse** to control all connected devices as a group
+* Device index color indicates the device status
+  * [White] Connected
+  * [Green] Selected
+  * [Grey] Not connected
+
+![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/simulator_02.png)
+* When Simulator is enabled, it is always started with 3 simulated devices
+  * [0] HMD 
+  * [1] Right Controller
+  * [2] Left Controller
