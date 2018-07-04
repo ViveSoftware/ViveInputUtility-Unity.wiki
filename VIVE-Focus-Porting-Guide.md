@@ -13,7 +13,7 @@ Note: VIVE Focus requires Unity Editor 5.6.3 and above
 
    ![portingguide_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_01.png)
 
-1. Import WaveVR SDK(version 2.0.32) Unity plugin
+1. Download and import [WaveVR SDK](https://developer.vive.com/resources/knowledgebase/wave-sdk/)(version 2.0.32) Unity plugin
    * Go to Assets > Import Package > Custom Package… and select wavevr.unitypackage
    * 3 extra folders(ControllerModel/Plugins/WaveVR) will appear in project folder
 
