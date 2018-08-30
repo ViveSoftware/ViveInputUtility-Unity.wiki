@@ -1,1 +1,17 @@
-...
+## How to use this in your project
+1. Open the VIU Settings in the editor (`Edit > Preferences > VIU Settings`) and check `Enable 6 Dof Simulator (Experimental)` under 'VIVE Focus'.
+
+   ![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/wave_vr_6dof_controller_simulator_01.png)
+
+2. Plug in an external keyboard into the headset's USB Type-C connector (you may need an adaptor).
+
+   ![](https://raw.githubusercontent.com/ViveSoftware/ViveInputUtility-Unity/gh-pages/assets/img/wave_vr_6dof_controller_simulator_02.png)
+
+## Two ways to simulate a 6 DoF controller
+1. External keyboard WASD/QE keys
+   * Press `WASD` keys to move around like a FPS game
+   * Press `QE` keys to move up and down
+
+2. External keyboard Ctrl/Shift modifier and Controller trackpad
+   * Hold `Ctrl` key and use trackpad to move horizontally (XZ plane)
+   * Hold `Shift` key and use trackpad to move vertically (XY plane)
