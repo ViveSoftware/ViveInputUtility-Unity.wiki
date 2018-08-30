@@ -15,3 +15,6 @@
 2. External keyboard Ctrl/Shift modifier and Controller trackpad
    * Hold `Ctrl` key and use trackpad to move horizontally (XZ plane)
    * Hold `Shift` key and use trackpad to move vertically (XY plane)
+
+## Reference
+   * [Vive Focus User Guide](https://vivedeveloper.com/wp-content/uploads/2018/03/ViveFocusUserGuideEnglish_20180124.pdf)
