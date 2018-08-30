@@ -9,8 +9,8 @@
 
 ## Two ways to simulate a 6 DoF controller
 1. External keyboard WASD/QE keys
-   * Press `WASD` keys to move around like a FPS game
-   * Press `QE` keys to move up and down
+   * Press `W`, `A`, `S`, and `D` keys to move around like a FPS game
+   * Press `Q` and `E` keys to move up and down
 
 2. External keyboard Ctrl/Shift modifier and Controller trackpad
    * Hold `Ctrl` key and use trackpad to move horizontally (XZ plane)
