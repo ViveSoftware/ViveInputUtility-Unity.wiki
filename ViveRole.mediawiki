@@ -16,7 +16,7 @@ Now there are 4 built-in role sets, each role set has their own default mapping 
 #:;Controller4 ~ 15
 #::Mapping to the rest of <b><i>n</i></b>th found controllers.
 # TrackerRole
-#:;Tracker0 ~ Tracker15
+#:;Tracker1 ~ Tracker15
 #::Mapping to the <b><i>n</i></b>th found generic trackers.
 # BodyRole
 #:;Head
