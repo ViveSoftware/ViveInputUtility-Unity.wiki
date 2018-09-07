@@ -19,12 +19,9 @@
    ![portingguide_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_02.png)
 
    * Fix compile error due to WVR API updated in latest release. 
-     In WaveVRModule.cs line 133, add `(uint)` as below,
+     In WaveVRModule.cs line 149, replace enum WVR_InputId_Alias1_Bumper into WVR_InputId_Alias1_Digital_Trigger,
      ```
-     if (Interop.WVR_GetInputDeviceState(deviceType, INPUT_TYPE, ref buttons, ref touches, m_analogStates, 
-     (uint)m_analogStates.Length))
-     {
-         ...
+     (1 << (int)(WVR_InputId.WVR_InputId_Alias1_Digital_Trigger));
      ```
 1. Go to **Edit > Preferences… > VIU Settings**, click Switch Platform button of VIVE Focus
 
