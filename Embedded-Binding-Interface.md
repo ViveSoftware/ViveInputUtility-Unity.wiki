@@ -1,39 +1,51 @@
-To enable role binding in VIU Settings.
-1. Load Binding Config on Start (**Optional**)
-   1. Users can click on Reload button in Setup Menu to load Binding Config.
-1. Enable Binding Interface Switch (**Required**)
+# Enable Binding Interface in project
+  * Goto [VIU Settings](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/VIU-Settings) and check following options
+    * VIVE device support (**Required**)
+    * Load Binding Config on Start (**Optional**)
+    * Enable Binding Interface Switch (**Required**)
 
-![binding_interface_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_01.png)
+![binding_interface_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_settings.png)
 
-***
-* NOTE: Binding Interface window can easily navigate by mouse clicks.
-* If Binding Config is not loaded on Start, developers can click on Reload button on Setup Menu to load config settings.
+# Open Binding Interface in running app or editor playing mode
+  * By default, you can press **RightShift + B** to open the binding interface
+    * Make sure your app gets the input focus (by clicking the app preview window or editor scene window)
+  * Use your mouse to control the UI
+    * UI won't shown in VR headset
 
-![binding_interface_02](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_02.png)
+# Create Bindings
+  1. Press '+' to add a new binding
 
-***
-Role Binding can be activated in any of the example scenes.
-* Choose any of the 3 roles to bind.
-* Click on the + button to bind device.
+![add binding](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_binding_ui_add_binding.png)
 
-![binding_interface_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_03.png)
+  2. Select preferred device
 
-* Developers can click at the connected devices shown in red box.
+![select device](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_binding_ui_select_device.png)
 
-![binding_interface_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_04.png)
+  3. Select preferred role
 
-* Use mouse to hover over any of the devices that will show device serial number in red box.
+![select role](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_binding_ui_select_role.png)
 
-![binding_interface_05](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_05.png)
+  4. Done!
 
-* Developers can define a role for the selected device.
+![select role](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_binding_ui_finish_add.png)
 
-![binding_interface_06](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_06.png)
-
-![binding_interface_07](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_07.png)
-
-![binding_interface_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_08.png)
-
-* Click Save button to save changes.
-
-![binding_interface_09](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/binding_interface_09.png)
+# Save/Load Bindings Config
+  * If "Load Binding Config on Start" is enabled, binding interface will automatically load the config (if exists) when app started
+  * The config file created by the binding interface is simply written in JSON format
+``` JSON
+{
+    "roles": [
+        {
+            "type": "HTC.UnityPlugin.Vive.BodyRole",
+            "bindings": [
+                {
+                    "device_sn": "LHR-00DCE3B7",
+                    "device_model": 3,
+                    "role_name": "RightFoot",
+                    "role_value": 4
+                }
+            ]
+        }
+    ]
+}
+```
