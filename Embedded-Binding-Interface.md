@@ -8,12 +8,12 @@
 
 # Open Binding Interface in running app or editor playing mode
   * By default, you can press **RightShift + B** to open the binding interface
-    * Make sure your app gets the input focus (by clicking the app preview window or editor scene window)
-  * Use your mouse to control the UI
+    * Make sure your app gets input focus (by clicking the app preview window or editor scene window)
+  * Use your mouse to control the UI shown in the app preview window or editor scene window
     * UI won't shown in VR headset
 
 # Create Bindings
-  1. Press '+' to add a new binding
+  1. Press '+' icon to add a new binding
 
 ![add binding](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/viu_binding_ui_add_binding.png)
 
