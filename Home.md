@@ -41,7 +41,7 @@ Now the plugin is extended with following features:
   * [VIU Settings](VIU-Settings)
   * [Simulator](Simulator)
   * [VIVE Focus Porting Guide](VIVE-Focus-Porting-Guide)
-
+  * [SteamVR-Input-System-Support](SteamVR-Input-System-Support)
 
 ## References
   * API Documentation
