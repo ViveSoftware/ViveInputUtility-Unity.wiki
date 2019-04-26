@@ -8,8 +8,7 @@ It is recommended to install the latest version to get better VR rendering perfo
 
 * Open a project in Unity Editor (5.3.6 or newer)
 * Import Vive Input Utility plugin from [Unity Asset Store](http://u3d.as/uF7) or download the latest release from [GitHub](https://github.com/ViveSoftware/ViveInputUtility-Unity/releases/latest)
-* If your target device is Vive or other OpenVR compatible device, you can also import SteamVR plugin to get better support.
-  - SteamVR plugin v2.0.x is currently **not** supported by VIU. Please use [v1.2.3](https://github.com/ValveSoftware/steamvr_unity_plugin/releases/download/1.2.3/SteamVR.Plugin.unitypackage) or older version instead. We are still [working](https://github.com/ViveSoftware/ViveInputUtility-Unity/issues/54) on supporting it.
+* If your target device is VIVE or other OpenVR compatible device, you can also import SteamVR plugin to get better support.
 
 * If your target device is Oculus, you can also import [OVRPlugin](https://developer.oculus.com/downloads/package/oculus-utilities-for-unity-5/) to get better support.
 
