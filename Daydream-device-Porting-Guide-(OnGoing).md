@@ -17,7 +17,7 @@
 
 1. Go to **Edit > Preferences… > VIU Settings**, click Switch Platform button of Daydream
 
-   ![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/gvr_portingguide_viusettings.png)
+   ![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/gvr_portingguide_viusettings_assetstore.png)
 
 1. Add ViveCameraRig and VivePointers prefabs to your scene, refer to [Example 0.Tutorial](Example-0.Tutorial)
 
