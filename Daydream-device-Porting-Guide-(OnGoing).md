@@ -10,22 +10,14 @@
 ### Steps to build APK
 1. Download and import Vive Input Utility([GitHub](https://github.com/ViveSoftware/ViveInputUtility-Unity/releases), [Asset Store](http://u3d.as/uF7)).
 
-   ![portingguide_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_01.png)
+   ![portingguide_01](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/gvr_portingguide.png)
 
 1. Download and import [GoogleVR SDK](https://github.com/googlevr/gvr-unity-sdk/releases) Unity plugin
    * Go to Assets > Import Package > Custom Package… and select GoogleVRForUnity_*.unitypackage
 
 1. Go to **Edit > Preferences… > VIU Settings**, click Switch Platform button of Daydream
 
-   ![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_03.png)
-
-1. Import recommended WaveVR Settings
-
-   ![portingguide_04](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_04.png)
-
-1. Check VIVE Focus in VIU Settings
-
-   ![portingguide_08](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_08.png)
+   ![portingguide_03](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/gvr_portingguide_viusettings.png)
 
 1. Add ViveCameraRig and VivePointers prefabs to your scene, refer to [Example 0.Tutorial](Example-0.Tutorial)
 
