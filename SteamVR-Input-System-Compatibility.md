@@ -1,5 +1,5 @@
 * __Step 1. Import Required Plugins__
-  - SteamVR Plugin v2.0 or v2.1
+  - SteamVR Plugin v2.0.1 and above
   - Upgrade VIU to v1.10 or later version, with OpenVR support checked
 
 * __Step 2. Include VIU Specific Action Sets and Default Bindings__
