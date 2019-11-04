@@ -35,3 +35,20 @@ public class MyActionScript : MonoBehaviour
   - For SteamVR Plugin v2.1.0 and above
     - **MUST** add _**SteamVR_ActivateActionSetOnLoad.cs**_
     ![custombinding6](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/custombinding6.png)
+```
+using UnityEngine;
+using Valve.VR;
+
+public class MyActionScript : MonoBehaviour
+{
+    public SteamVR_Action_Boolean myAction;
+    public SteamVR_Input_Sources handType;
+
+    void Update()
+    {
+        Debug.Log("Value GetState:" + myAction.GetState(handType));
+        Debug.Log("Value GetStateUp:" + myAction.GetStateUp(handType));
+        Debug.Log("Value GetStateDown:" + myAction.GetStateDown(handType));
+    }
+}
+```
