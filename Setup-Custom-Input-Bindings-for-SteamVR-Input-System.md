@@ -11,7 +11,7 @@
     ![custombinding3](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/custombinding3.png)
     ![custombinding4](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/custombinding4.png)
 
-* __Step 3. Create new action script__
+* __Step 3. (METHOD 1) Create new action script__
   - For SteamVR Plugin v2.0.1, this version is quite buggy
     - **MUST** add _**SteamVR_Behaviour.cs**_ and _**SteamVR_ActivateActionSetOnLoad.cs**_
     ![custombinding5](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/custombinding5.png)
@@ -32,6 +32,7 @@ public class MyActionScript : MonoBehaviour
     }
 }
 ```
+* __Step 3. (METHOD 2) Create new action script__
   - For SteamVR Plugin v2.1.0 and above
     - **MUST** add _**SteamVR_ActivateActionSetOnLoad.cs**_
     ![custombinding6](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/custombinding6.png)
