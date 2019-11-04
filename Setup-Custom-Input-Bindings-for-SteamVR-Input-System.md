@@ -44,6 +44,22 @@ public class MyActionScript : MonoBehaviour
     public SteamVR_Action_Boolean myAction;
     public SteamVR_Input_Sources handType;
 
+    void Start()
+    {
+        myAction.AddOnStateDownListener(TriggerDown, handType);
+        myAction.AddOnStateUpListener(TriggerUp, handType);
+    }
+
+    public void TriggerUp(SteamVR_Action_Boolean fromAction, SteamVR_Input_Sources fromSource)
+    {
+        //TODO
+    }
+
+    public void TriggerDown(SteamVR_Action_Boolean fromAction, SteamVR_Input_Sources fromSource)
+    {
+        //TODO
+    }
+
     void Update()
     {
         Debug.Log("Value GetState:" + myAction.GetState(handType));
