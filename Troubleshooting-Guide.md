@@ -7,3 +7,12 @@
    * Clear _Scripting Define Symbols_ field
    * Go to Edit > Preferences > VIU Settings
    * Click _Repair Define Symbols_ button
+
+1. VIVE controller shows pattern and no controller input
+   * No 100% possible solution yet, please try below methods to resolve
+   * [Reported issue](https://github.com/ViveSoftware/ViveInputUtility-Unity/issues/136)
+   * Reported occur in Unity Editor, but also occur in actual build?
+   * Try restarting SteamVR
+   * Try reinstall VIVE drivers
+
+   ![troubleshooting_controller](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/troubleshooting_controller.PNG)
