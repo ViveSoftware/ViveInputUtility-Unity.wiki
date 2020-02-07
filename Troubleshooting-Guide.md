@@ -16,3 +16,10 @@
    * Try reinstall VIVE drivers
 
    ![troubleshooting_controller](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/troubleshooting_controller.PNG)
+
+1. Multiple VIVE trackers pairing issue
+   * Waiting for developer's response
+   * [Reported issue](https://github.com/ViveSoftware/ViveInputUtility-Unity/issues/167)
+   * Symptom: Always the last device not shown
+   * Unplug BT dongle one by one and check tracker's connection
+   * Found the BT dongle that is not paired, change USB port or clear the pairing data and reconnect
