@@ -13,7 +13,7 @@ Now the plugin is extended with following features:
   * Teleport
   * Virtual Role to identify VR devices
   * Support devices
-    - VIVE, VIVE Pro, VIVE Cpsmos (any OpenVR compatible device)
+    - VIVE, VIVE Pro, VIVE Cosmos (any OpenVR compatible device)
     - Oculus Rift & Touch, Rift S, Go, Quest
     - Daydream
     - VIVE Focus, VIVE Focuss+ (any VIVE Wave compatible device)
