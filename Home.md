@@ -16,7 +16,7 @@ Now the plugin is extended with following features:
     - VIVE, VIVE Pro, VIVE Cosmos (any OpenVR compatible device)
     - Oculus Rift & Touch, Rift S, Go, Quest
     - Daydream
-    - VIVE Focus, VIVE Focus+ (any VIVE Wave compatible device)
+    - VIVE Focus, VIVE Focus Plus (any VIVE Wave compatible device)
 
 ## Installing Vive Input Utility
   * [Getting started](Getting-started)
