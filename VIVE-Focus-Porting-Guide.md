@@ -51,4 +51,8 @@
 
    ![portingguide_07](https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/portingguide_07.png)
 
+1. Wrong controller render model shown
+   * WaveSDK <2.0.x will not show correct render model
+   * WaveSDK >=2.1.x will show only Finch render model
+   * WaveSDK >=3.0.2 can show Chirp render model
 ***
