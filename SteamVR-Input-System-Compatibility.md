@@ -21,7 +21,7 @@
 * __Step 3. Manage Tracking Devices__
   - ✔️ If your apps/games only involved **2 handed controllers** (Vive Controller, Knuckles, Oculus Touch, WMR Controller)
     - No additional settings required, SteamVR will automatically apply bindings for Left/Right Hand.
-  - ⚠️ If your apps/games involved **2 handed controllers** and **numbers of Vive Trackers**
+  - ⚠️ <del>If your apps/games involved **2 handed controllers** and **numbers of Vive Trackers**
     - Open "Manage Vive Trackers" UI and set your trackers to the following roles individually
       - Left Foot
       - Right Foot
@@ -32,7 +32,7 @@
       - Camera
       - Keyboard
     - Notice that orders is unimportant, just make sure all trackers have different role.
-    - Notice that you only able to setup up roles for up to 8 trackers in this case. For other connected trackers with no role(disabled) or duplicated role, VIU only handles their tracking data but not input data, because there is no default binding is applied. If someone knows how to do that, please let us know.
+    - Notice that you only able to setup up roles for up to 8 trackers in this case. For other connected trackers with no role(disabled) or duplicated role, VIU only handles their tracking data but not input data, because there is no default binding is applied. If someone knows how to do that, please let us know.</del>
   - ⚠️ If your apps/games only involved **numbers of Vive Trackers**
     - Open "Manage Vive Trackers" UI and set your trackers to the following roles individually
       - Left Hand
