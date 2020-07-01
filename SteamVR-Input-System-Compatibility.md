@@ -33,7 +33,7 @@
       - Keyboard
     - Notice that orders is unimportant, just make sure all trackers have different role.
     - Notice that you only able to setup up roles for up to 8 trackers in this case. For other connected trackers with no role(disabled) or duplicated role, VIU only handles their tracking data but not input data, because there is no default binding is applied. If someone knows how to do that, please let us know.</del>
-  - ⚠️ If your apps/games only involved **numbers of Vive Trackers**
+  - ⚠️ <del>If your apps/games only involved **numbers of Vive Trackers**
     - Open "Manage Vive Trackers" UI and set your trackers to the following roles individually
       - Left Hand
       - Right Hand
@@ -46,7 +46,7 @@
       - Camera
       - Keyboard
     - Notice that orders is unimportant, just make sure all trackers have different role.
-    - Notice that you only able to setup up roles for up to 10 trackers in this case. For other connected trackers with no role(disabled) or duplicated role, VIU only handles their tracking data but not input data, because there is no default binding is applied. If someone knows how to do that, please let us know.
+    - Notice that you only able to setup up roles for up to 10 trackers in this case. For other connected trackers with no role(disabled) or duplicated role, VIU only handles their tracking data but not input data, because there is no default binding is applied. If someone knows how to do that, please let us know.</del>
   - ❌ If your apps/games involved **more then 2 Vive Controllers**
     - VIU will handle tracking & input data for two of the connected controllers. For other controllers, VIU only handles their tracking data but not input data. Like Vive Trackers without roles, there is no default binding applied for them. If someone knows how to bind actions for other controllers, please let us know.
     - Notice that VIU handles the two controller that are assigned to Left/Right Hand, witch is controlled by SteamVR runtime. You can rebind the two controller to other VIU roles in your project and get their inputs as usual, but for other controllers, VIU will never get their inputs even if you rebind them into VIU role RightHand and LeftHand.
