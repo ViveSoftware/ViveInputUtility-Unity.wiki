@@ -1,7 +1,7 @@
 ViveRole is a mapping system that relate between logic roles and tracking devices.
-That means application can indicate tracking device by logic role instead of device index.
+That means application can indicate tracking device by semantic role name instead of device index.
 
-= Logic Roles =
+= Built-in Roles =
 Now there are 4 built-in role sets, each role set has their own default mapping logic:
 # DeviceRole
 #:;Device0 ~ Device15
@@ -87,16 +87,14 @@ Note that <b>ViveRoleProperty</b>'s value can also be changed in inspector:
 
 [[https://github.com/ViveSoftware/ViveInputUtility-Unity/blob/gh-pages/assets/img/example_component_using_vive_role_property.png]]
 
-= Create Customized Role =
+= Create Custom Role =
 
-= Role Bindings =
-
-You can create custom role in an instant by adding '''ViveRoleEnumAttribute''' to your enum type.
+You can create custom role by adding '''ViveRoleEnumAttribute''' to your enum type.
 For example:
 ``` csharp
 using HTC.UnityPlugin.Vive;
 
-[ViveRoleEnum((int)MyEquipRole.None)]// must indicate a initial/null state as a invalid role
+[ViveRoleEnum((int)MyEquipRole.None)]// must specify invalid role value as default role value
 public enum MyEquipRole
 {
     None,
@@ -107,7 +105,7 @@ public enum MyEquipRole
 }
 ```
 
-You can customize auto-mapping logic by implementing '''<nowiki>ViveRoleHandler<EnumType></nowiki>''' and call '''ViveRole.AssignMapHandler()''' to enable it.
+You can customize auto-mapping logic by implementing '''<nowiki>ViveRoleHandler<EnumType></nowiki>''' and call '''ViveRole.AssignMapHandler()''' to apply it.
 For Example:
 ``` csharp
 using UnityEngine;
@@ -139,7 +137,7 @@ public class MyEquipRoleManager : MonoBehaviour
 
     public void Awake()
     {
-        // must assign the handler to enable auto-mapping
+        // assign the handler to apply the auto-mapping logic
         ViveRole.AssignMapHandler(handler);
     }
 
@@ -149,4 +147,15 @@ public class MyEquipRoleManager : MonoBehaviour
         return VivePose.IsValidEx(role);
     }
 }
+```
+
+= Role Bindings =
+
+Binding feature allows overriding auto-mapping result.
+When a device serial number is bound to a role, the device with certain SN will force map to that role when it is connected.
+This can be performed in either [Embedded Binding UI](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface) or bind manually in scripts.
+
+``` csharp
+// Bind "LHT-XXXXXXXXX" to BodyRole.LeftFoot
+ViveRole.GetMap<BodyRole>().BindDeviceToRole("LHT-XXXXXXXXX", BodyRole.LeftFoot);
 ```
