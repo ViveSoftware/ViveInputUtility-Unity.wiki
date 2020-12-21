@@ -153,7 +153,9 @@ public class MyEquipRoleManager : MonoBehaviour
 
 Binding feature allows overriding auto-mapping result.
 When a device serial number is bound to a role, the device with certain SN will force map to that role when it is connected.
-This can be performed in either [Embedded Binding UI](https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface) or bind manually in scripts.
+This can be performed in either  [https://github.com/ViveSoftware/ViveInputUtility-Unity/wiki/Embedded-Binding-Interface Embedded Binding UI] or bind manually in scripts.
+
+
 
 ``` csharp
 // Bind "LHT-XXXXXXXXX" to BodyRole.LeftFoot
